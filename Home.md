@@ -1,1 +1,3 @@
 Welcome to the Team Chaos Wiki!
+
+> ##### _Abstract:_ A Chaos Automaton is an automaton which is able to generate fractals. This website is designed to accompany Dr. Wilson’s Ph.D. dissertation research in the field of Chaos Automata by allowing visitors to learn about what the Chaos Automaton does through the use of inputs which will allow them to manipulate the output of the automaton. The website implements a Chaos Automaton and allows users to interact with the automata by inputting their name or a word as a Seed for the automata to then generate a pattern and form a fractal.
