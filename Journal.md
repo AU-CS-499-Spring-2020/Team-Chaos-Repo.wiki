@@ -12,8 +12,15 @@
 > ##### _Task:_ Team Meeting to finalize the Prospectus and to begin to divvy up tasks for the feasibility study. Also worked on finalizing the URCA abstract
 > ##### _What Accomplished:_ Worked on, and submitted prospectus; worked on the feasibility study, and got most of it finished; Got the journal working and began logging journal entries in the wiki section of the repository, and submitted the URCA abstract to Dr. Wilson for revision
 > ##### _Time Duration:_ 2 Hours
+
 #### January 27th, 2020 : 9:00 AM
 > ##### _In Attendance:_ Brennen Nalley, Kyle Ackert, Renee Lucas
 > ##### _Task:_ Team Meeting to finalize the feasibility study and the abstract
 > ##### _What Accomplished:_ Talked with Dr. Wilson to gather more information about the automata. Also rewrote the abstract and will be sent to Dr. Wilson for revisions. Looked over the feasibility study and revised it. 
 > ##### _Time Duration:_ 1.5 Hours
+
+#### January 27, 2020 : 2:00 PM
+> ##### _In Attendance:_ Branden
+> ##### _Task:_ begin work on website skeleton as well as publishing site to be available for viewing, review feasibility study
+> ##### _What Accomplished:_
+> ##### _Time Duration:_ 1 Hour
