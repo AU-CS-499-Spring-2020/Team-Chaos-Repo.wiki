@@ -22,5 +22,5 @@
 #### January 27, 2020 : 2:00 PM
 > ##### _In Attendance:_ Branden
 > ##### _Task:_ begin work on website skeleton as well as publishing site to be available for viewing, review feasibility study
-> ##### _What Accomplished:_
-> ##### _Time Duration:_ 1 Hour
+> ##### _What Accomplished:_ created website skeleton using php, looked over feasibility study, cannot use github to host site.
+> ##### _Time Duration:_ 1.5 Hours
