@@ -10,5 +10,10 @@
 #### January 24, 2020 : 9:00 AM
 > ##### _In Attendance:_ Branden Barber, Brennen Nalley, Jacob Garry, Kyle Ackert, Renee Lucas
 > ##### _Task:_ Team Meeting to finalize the Prospectus and to begin to divvy up tasks for the feasibility study. Also worked on finalizing the URCA abstract
-> ##### _What Accomplished:_ Worked on, and submitted prospectus; worked on feasibility study, and got most of it finished; Got the journal working and began logging journal entries in the wiki section of the repository, and submitted the URCA abstract to Dr. Wilson for revision
+> ##### _What Accomplished:_ Worked on, and submitted prospectus; worked on the feasibility study, and got most of it finished; Got the journal working and began logging journal entries in the wiki section of the repository, and submitted the URCA abstract to Dr. Wilson for revision
+> ##### _Time Duration:_ 2 Hours
+#### January 27th, 2020 : 9:00 AM
+> ##### _In Attendance:_ Branden Barber, Brennen Nalley, Kyle Ackert, Renee Lucas
+> ##### _Task:_ Team Meeting to finalize the feasibility study and the abstract
+> ##### _What Accomplished:_ 
 > ##### _Time Duration:_ 2 Hours
