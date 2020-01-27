@@ -16,4 +16,4 @@
 > ##### _In Attendance:_ Brennen Nalley, Kyle Ackert, Renee Lucas
 > ##### _Task:_ Team Meeting to finalize the feasibility study and the abstract
 > ##### _What Accomplished:_ Talked with Dr. Wilson to gather more information about the automata. Also rewrote the abstract and will be sent to Dr. Wilson for revisions. Looked over the feasibility study and revised it. 
-> ##### _Time Duration:_ 2 Hours
+> ##### _Time Duration:_ 1.5 Hours
