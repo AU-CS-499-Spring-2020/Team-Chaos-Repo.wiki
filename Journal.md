@@ -20,7 +20,7 @@
 > ##### _Time Duration:_ 1.5 Hours
 
 #### January 27, 2020 : 2:00 PM
-> ##### _In Attendance:_ Branden
+> ##### _In Attendance:_ Branden Barber
 > ##### _Task:_ begin work on website skeleton as well as publishing site to be available for viewing, review feasibility study
 > ##### _What Accomplished:_ created website skeleton using php, looked over feasibility study, cannot use github to host site.
 > ##### _Time Duration:_ 1.5 Hours
@@ -30,3 +30,8 @@
 > ##### _Task:_ Sketch initial website design, discuss technology being used
 > ##### _What Accomplished:_ got sketches of the website designs (basic), decided on HTML, CSS, JS
 > ##### _Time Duration:_ 30 Minutes
+#### January 28th, 2020 : 6:30 PM
+> ##### _In Attendance:_ Renee Lucas
+> ##### _Task:_ Revised URCA Abstract and the Fesability Study
+> ##### _What Accomplished:_ URCA Abstract sent to Dr. Wilson for revisions
+> ##### _Time Duration:_ 1 Hour
