@@ -24,3 +24,9 @@
 > ##### _Task:_ begin work on website skeleton as well as publishing site to be available for viewing, review feasibility study
 > ##### _What Accomplished:_ created website skeleton using php, looked over feasibility study, cannot use github to host site.
 > ##### _Time Duration:_ 1.5 Hours
+
+#### January 27, 2020 : 7:45 PM
+> ##### _In Attendance:_ Branden Barber, Jacob Garry
+> ##### _Task:_ Sketch initial website design, discuss technology being used
+> ##### _What Accomplished:_ got sketches of the website designs (basic), decided on HTML, CSS, JS
+> ##### _Time Duration:_ 30 Minutes
