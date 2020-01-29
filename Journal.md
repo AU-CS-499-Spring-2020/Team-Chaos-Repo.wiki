@@ -33,6 +33,6 @@
 
 #### January 28th, 2020 : 6:30 PM
 > ##### _In Attendance:_ Renee Lucas
-> ##### _Task:_ Revised URCA Abstract and the Fesability Study
-> ##### _What Accomplished:_ URCA Abstract sent to Dr. Wilson for revisions, Fesability study modified due to the new abstract. Also began assemebling the checkpoint one presentation powerpoint. 
-> ##### _Time Duration:_ 1.5 Hours
+> ##### _Task:_ Revised URCA Abstract and the Feasibility Study
+> ##### _What Accomplished:_ URCA Abstract sent to Dr. Wilson for revisions, Feasibility study modified due to the new abstract. Also began assembling the checkpoint one presentation PowerPoint. 
+> ##### _Time Duration:_ 1 Hour
