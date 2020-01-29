@@ -35,4 +35,4 @@
 > ##### _In Attendance:_ Renee Lucas
 > ##### _Task:_ Revised URCA Abstract and the Fesability Study
 > ##### _What Accomplished:_ URCA Abstract sent to Dr. Wilson for revisions, Fesability study modified due to the new abstract. Also began assemebling the checkpoint one presentation powerpoint. 
-> ##### _Time Duration:_ 1.5 Hour
+> ##### _Time Duration:_ 1.5 Hours
