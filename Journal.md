@@ -37,8 +37,14 @@
 > ##### _What Accomplished:_ URCA Abstract sent to Dr. Wilson for revisions, Feasibility study modified due to the new abstract. Also began assembling the checkpoint one presentation PowerPoint. 
 > ##### _Time Duration:_ 1 Hour
 
-#### January 29th, 2020 : 9:45 PM
+#### January 29th, 2020 : 9:45 AM
 > ##### _In Attendance:_ Renee Lucas
 > ##### _Task:_ Turn in Feasibility Study
 > ##### _What Accomplished:_ Make final edits and turn in Feasibiility Study
+> ##### _Time Duration:_ 10 Minutes
+
+#### January 30th, 2020 : 9:20 PM
+> ##### _In Attendance:_ Renee Lucas
+> ##### _Task:_ Submit URCA Abstract
+> ##### _What Accomplished:_ Make final edits and submit the URCA Abstract
 > ##### _Time Duration:_ 10 Minutes
