@@ -48,3 +48,9 @@
 > ##### _Task:_ Submit URCA Abstract
 > ##### _What Accomplished:_ Make final edits and submit the URCA Abstract
 > ##### _Time Duration:_ 10 Minutes
+
+#### January 31st, 2020 : 9:30 PM
+> ##### _In Attendance:_ Branden Barber, Brennen Nalley, Renee Lucas
+> ##### _Task:_ Work on Progress Presentation #1
+> ##### _What Accomplished:_ Outlined and filled in most of the presentation
+> ##### _Time Duration:_  30 Minutes
