@@ -60,3 +60,9 @@
 > ##### _Task:_ Work on Progress Presentation #1
 > ##### _What Accomplished:_Final look through of the presentation
 > ##### _Time Duration:_  10 Minutes
+
+#### Feburary 3rd, 2020 : 3:00 PM
+> ##### _In Attendance:_ Brennen Nalley, Renee Lucas
+> ##### _Task:_ Work on Progress Report #1
+> ##### _What Accomplished:_Typed up and reviewed progress report
+> ##### _Time Duration:_  1.5 hours
