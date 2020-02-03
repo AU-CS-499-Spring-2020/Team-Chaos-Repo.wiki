@@ -54,3 +54,9 @@
 > ##### _Task:_ Work on Progress Presentation #1
 > ##### _What Accomplished:_ Outlined and filled in most of the presentation
 > ##### _Time Duration:_  30 Minutes
+
+#### Feburary 3rd, 2020 : 10:00 AM
+> ##### _In Attendance:_ Renee Lucas
+> ##### _Task:_ Work on Progress Presentation #1
+> ##### _What Accomplished:_Final look through of the presentation
+> ##### _Time Duration:_  10 Minutes
