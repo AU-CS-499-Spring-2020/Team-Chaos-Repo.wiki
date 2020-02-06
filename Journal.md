@@ -66,3 +66,9 @@
 > ##### _Task:_ Work on Progress Report #1
 > ##### _What Accomplished:_Typed up and reviewed progress report
 > ##### _Time Duration:_  1.5 hours
+
+#### February 6, 2020 : 11:50 AM
+> ##### _In Attendance:_ Branden Barber
+> ##### _Task:_ Create website skeleton
+> ##### _What Accomplished:_ 
+> ##### _Time Duration:_ 
