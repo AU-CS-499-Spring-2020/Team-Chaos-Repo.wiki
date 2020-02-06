@@ -70,5 +70,5 @@
 #### February 6, 2020 : 11:50 AM
 > ##### _In Attendance:_ Branden Barber
 > ##### _Task:_ Create website skeleton
-> ##### _What Accomplished:_ 
-> ##### _Time Duration:_ 
+> ##### _What Accomplished:_ created pages and nav bar
+> ##### _Time Duration:_ 45 minutes
