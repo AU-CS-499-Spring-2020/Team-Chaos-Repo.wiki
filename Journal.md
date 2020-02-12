@@ -79,3 +79,9 @@
 > ##### _Task:_ work on website
 > ##### _What Accomplished:_ worked a small bit on website
 > ##### _Time Duration:_ 20 minutes
+
+#### February 12, 2020 : 9:00 AM
+> ##### _In Attendance:_ Renee Lucas, Branden Barber, Jacob Garry
+> ##### _Task:_ edit revised URCA abstract
+> ##### _What Accomplished:_ 
+> ##### _Time Duration:_ 
