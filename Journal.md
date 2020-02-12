@@ -81,7 +81,7 @@
 > ##### _Time Duration:_ 20 minutes
 
 #### February 12, 2020 : 9:00 AM
-> ##### _In Attendance:_ Renee Lucas, Branden Barber, Jacob Garry
+> ##### _In Attendance:_ Renee Lucas, Branden Barber, Jacob Garry, Brennen Nalley, Kyle Ackert
 > ##### _Task:_ edit revised URCA abstract
 > ##### _What Accomplished:_ 
 > ##### _Time Duration:_ 
