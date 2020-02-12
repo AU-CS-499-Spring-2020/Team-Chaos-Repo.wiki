@@ -85,3 +85,9 @@
 > ##### _Task:_ edit revised URCA abstract
 > ##### _What Accomplished:_ Reviewed, and revised the reviewed URCA abstract
 > ##### _Time Duration:_ 50 minutes
+
+#### February 12, 2020 : 2:10 PM
+> ##### _In Attendance:_ Branden Barber, Jacob Garry
+> ##### _Task:_ work on website
+> ##### _What Accomplished:_ 
+> ##### _Time Duration:_ 
