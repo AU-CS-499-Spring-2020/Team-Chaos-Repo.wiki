@@ -89,5 +89,5 @@
 #### February 12, 2020 : 2:10 PM
 > ##### _In Attendance:_ Branden Barber, Jacob Garry
 > ##### _Task:_ work on website
-> ##### _What Accomplished:_ 
-> ##### _Time Duration:_ 
+> ##### _What Accomplished:_ found a website template and started modifying it
+> ##### _Time Duration:_ 30 minutes
