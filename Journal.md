@@ -91,3 +91,9 @@
 > ##### _Task:_ work on website
 > ##### _What Accomplished:_ found a website template and started modifying it
 > ##### _Time Duration:_ 30 minutes
+
+#### February 17, 2020 : 2:40 PM
+> ##### _In Attendance:_ Branden Barber
+> ##### _Task:_ work on website
+> ##### _What Accomplished:_ worked on website
+> ##### _Time Duration:_ 20 minutes
