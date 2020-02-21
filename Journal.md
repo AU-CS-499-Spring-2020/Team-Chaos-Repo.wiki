@@ -101,6 +101,6 @@
 
 #### February 21, 2020 : 9:10 AM
 > ##### _In Attendance:_ Jacob Garry, Branden Barber, Kyle Ackert, Renee Lucas, Brennen Nalley
-> ##### _Task:_ Get info about project from Dr. Wilson, 
-> ##### _What Accomplished:_ 
-> ##### _Time Duration:_ 
+> ##### _Task:_ Get info about project from Dr. Wilson, create slides
+> ##### _What Accomplished:_ Talked to Dr. Wilson, and got our starting point for the backend
+> ##### _Time Duration:_ 1 Hour, 15 Minutes
