@@ -97,3 +97,10 @@
 > ##### _Task:_ work on website
 > ##### _What Accomplished:_ worked on website
 > ##### _Time Duration:_ 20 minutes
+
+
+#### February 21, 2020 : 9:10 AM
+> ##### _In Attendance:_ Jacob Garry, Branden Barber, Kyle Ackert, Renee Lucas, Brennen Nalley
+> ##### _Task:_ Get info about project from Dr. Wilson, 
+> ##### _What Accomplished:_ 
+> ##### _Time Duration:_ 
