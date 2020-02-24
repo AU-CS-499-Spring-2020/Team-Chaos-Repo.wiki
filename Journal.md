@@ -98,9 +98,14 @@
 > ##### _What Accomplished:_ worked on website
 > ##### _Time Duration:_ 20 minutes
 
-
 #### February 21, 2020 : 9:10 AM
 > ##### _In Attendance:_ Jacob Garry, Branden Barber, Kyle Ackert, Renee Lucas, Brennen Nalley
 > ##### _Task:_ Get info about project from Dr. Wilson, create slides
 > ##### _What Accomplished:_ Talked to Dr. Wilson, and got our starting point for the backend
 > ##### _Time Duration:_ 1 Hour, 15 Minutes
+
+#### February 24, 2020 : 9:30 AM
+> ##### _In Attendance:_ Kyle Ackert, Renee Lucas, Brennen Nalley
+> ##### _Task:_ Begin the backend classes
+> ##### _What Accomplished:_ Created the StringGenerator and States Classes
+> ##### _Time Duration:_ 1 Hour, 30 Minutes
