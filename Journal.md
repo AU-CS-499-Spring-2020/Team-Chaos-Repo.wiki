@@ -113,6 +113,6 @@
 
 #### February 24, 2020 : 8:00 AM
 > ##### _In Attendance:_ Branden Barber
-> ##### _Task:_ finish website initial design for progress report
-> ##### _What Accomplished:_ Finished initial website design
+> ##### _Task:_ finish website initial design for progress report, and progress report/presenation
+> ##### _What Accomplished:_ Finished initial website design/progress report/presentation
 > ##### _Time Duration:_ 2 Hours
