@@ -111,6 +111,13 @@
 > ##### _Time Duration:_ 1 Hour, 30 Minutes
 
 
+
+#### February 28, 2020 : 9:00 AM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert
+> ##### _Task:_ Work on presentation for progress report
+> ##### _What Accomplished:_ mostly finished progress report
+> ##### _Time Duration:_ 1 Hour, 30 Minutes
+
 #### February 24, 2020 : 8:00 AM
 > ##### _In Attendance:_ Branden Barber
 > ##### _Task:_ finish website initial design for progress report, and progress report/presenation
