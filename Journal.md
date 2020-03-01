@@ -109,3 +109,10 @@
 > ##### _Task:_ Begin the backend classes
 > ##### _What Accomplished:_ Created the StringGenerator and States Classes
 > ##### _Time Duration:_ 1 Hour, 30 Minutes
+
+
+#### February 24, 2020 : 8:00 AM
+> ##### _In Attendance:_ Branden Barber
+> ##### _Task:_ finish website initial design for progress report
+> ##### _What Accomplished:_ Finished initial website design
+> ##### _Time Duration:_ 2 Hours
