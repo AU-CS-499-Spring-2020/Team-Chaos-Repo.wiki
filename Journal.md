@@ -124,7 +124,7 @@
 > ##### _What Accomplished:_ Finished initial website design/progress report/presentation
 > ##### _Time Duration:_ 2 Hours
 
-#### March 16, 2020 : 8:00 AM
+#### March 16, 2020 : 9:00 AM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Jacob Garry, Brennen Nalley, Kyle Ackert
 > ##### _Task:_ discuss further plans for remote work
 > ##### _What Accomplished:_ 
