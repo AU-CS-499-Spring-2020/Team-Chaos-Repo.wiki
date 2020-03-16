@@ -127,5 +127,5 @@
 #### March 16, 2020 : 9:00 AM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Jacob Garry, Brennen Nalley, Kyle Ackert
 > ##### _Task:_ discuss further plans for remote work
-> ##### _What Accomplished:_ 
-> ##### _Time Duration:_ 
+> ##### _What Accomplished:_ discussed future plans for remote work conditions
+> ##### _Time Duration:_ 1 hour
