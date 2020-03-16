@@ -118,8 +118,14 @@
 > ##### _What Accomplished:_ mostly finished progress report
 > ##### _Time Duration:_ 1 Hour, 30 Minutes
 
-#### February 24, 2020 : 8:00 AM
+#### March 1, 2020 : 8:00 AM
 > ##### _In Attendance:_ Branden Barber
 > ##### _Task:_ finish website initial design for progress report, and progress report/presenation
 > ##### _What Accomplished:_ Finished initial website design/progress report/presentation
 > ##### _Time Duration:_ 2 Hours
+
+#### March 16, 2020 : 8:00 AM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Jacob Garry, Brennen Nalley, Kyle Ackert
+> ##### _Task:_ discuss further plans for remote work
+> ##### _What Accomplished:_ 
+> ##### _Time Duration:_ 
