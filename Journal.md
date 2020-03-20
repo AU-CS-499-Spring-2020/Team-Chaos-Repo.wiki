@@ -135,3 +135,9 @@
 > ##### _Task:_ discuss further plans for remote work
 > ##### _What Accomplished:_ discussed future plans for remote work conditions
 > ##### _Time Duration:_ 1 hour
+
+#### March 20, 2020 : 2:00 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert
+> ##### _Task:_ work on back end coding
+> ##### _What Accomplished:_ worked on back end coding
+> ##### _Time Duration:_ 2 hours 45 minutes
