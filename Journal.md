@@ -141,3 +141,9 @@
 > ##### _Task:_ work on back end coding
 > ##### _What Accomplished:_ worked on back end coding
 > ##### _Time Duration:_ 2 hours 45 minutes
+
+#### March 25, 2020 : 8:00 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ work on canvas
+> ##### _What Accomplished:_ 
+> ##### _Time Duration:_ 
