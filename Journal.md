@@ -76,31 +76,31 @@
 
 #### February 7, 2020 : 2:50 PM
 > ##### _In Attendance:_ Branden Barber
-> ##### _Task:_ work on website
-> ##### _What Accomplished:_ worked a small bit on website
+> ##### _Task:_ Work on website frontend
+> ##### _What Accomplished:_ Worked a small bit on website design
 > ##### _Time Duration:_ 20 minutes
 
 #### February 12, 2020 : 9:00 AM
 > ##### _In Attendance:_ Renee Lucas, Branden Barber, Jacob Garry, Brennen Nalley, Kyle Ackert
-> ##### _Task:_ edit revised URCA abstract
+> ##### _Task:_ Edit revised URCA abstract
 > ##### _What Accomplished:_ Reviewed, and revised the reviewed URCA abstract
 > ##### _Time Duration:_ 50 minutes
 
 #### February 12, 2020 : 2:10 PM
 > ##### _In Attendance:_ Branden Barber, Jacob Garry
-> ##### _Task:_ work on website
-> ##### _What Accomplished:_ found a website template and started modifying it
+> ##### _Task:_ Work on website
+> ##### _What Accomplished:_ Found a website template and started modifying it
 > ##### _Time Duration:_ 30 minutes
 
 #### February 17, 2020 : 2:40 PM
 > ##### _In Attendance:_ Branden Barber
-> ##### _Task:_ work on website
-> ##### _What Accomplished:_ worked on website
+> ##### _Task:_ Work on website Deisign Frontend
+> ##### _What Accomplished:_ Worked on website, implementing the template
 > ##### _Time Duration:_ 20 minutes
 
 #### February 21, 2020 : 9:10 AM
 > ##### _In Attendance:_ Jacob Garry, Branden Barber, Kyle Ackert, Renee Lucas, Brennen Nalley
-> ##### _Task:_ Get info about project from Dr. Wilson, create slides
+> ##### _Task:_ Get info about the project from Dr. Wilson, create slides
 > ##### _What Accomplished:_ Talked to Dr. Wilson, and got our starting point for the backend
 > ##### _Time Duration:_ 1 Hour, 15 Minutes
 
@@ -110,47 +110,45 @@
 > ##### _What Accomplished:_ Created the StringGenerator and States Classes
 > ##### _Time Duration:_ 1 Hour, 30 Minutes
 
-
-
 #### February 28, 2020 : 9:00 AM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert
 > ##### _Task:_ Work on presentation for progress report
-> ##### _What Accomplished:_ mostly finished progress report
+> ##### _What Accomplished:_ Mostly finished progress report, few additional final touches are needed
 > ##### _Time Duration:_ 1 Hour, 30 Minutes
 
 #### March 1, 2020 : 8:00 AM
 > ##### _In Attendance:_ Branden Barber
-> ##### _Task:_ finish website initial design for progress report, and progress report/presenation
+> ##### _Task:_ Finish website initial design for progress report, and progress report/presenation
 > ##### _What Accomplished:_ Finished initial website design/progress report/presentation
 > ##### _Time Duration:_ 2 Hours
 
 #### March 16, 2020 : 9:00 AM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Jacob Garry, Brennen Nalley, Kyle Ackert
-> ##### _Task:_ discuss further plans for remote work
-> ##### _What Accomplished:_ discussed future plans for remote work conditions
+> ##### _Task:_ Discuss further plans for remote work
+> ##### _What Accomplished:_ Discussed future plans for remote work conditions
 > ##### _Time Duration:_ 1 hour
 
 #### March 18, 2020 : 8:20 PM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert
-> ##### _Task:_ discuss further plans for remote work
-> ##### _What Accomplished:_ discussed future plans for remote work conditions
+> ##### _Task:_ Discuss further plans for remote work
+> ##### _What Accomplished:_ Discussed future plans for remote work conditions
 > ##### _Time Duration:_ 1 hour
 
 #### March 20, 2020 : 2:00 PM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert
-> ##### _Task:_ work on back end coding
-> ##### _What Accomplished:_ worked on back end coding
+> ##### _Task:_ Work on back end coding
+> ##### _What Accomplished:_ Worked on back end coding and design of the classes
 > ##### _Time Duration:_ 2 hours 45 minutes
 
 #### March 25, 2020 : 8:00 PM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
-> ##### _Task:_ work on canvas
-> ##### _What Accomplished:_ 
+> ##### _Task:_ Work on canvas
+> ##### _What Accomplished:_ Research and development of the inital canvas structure
 > ##### _Time Duration:_ 2 hours
 
 #### March 27, 2020 : 7:30 PM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
-> ##### _Task:_ work on canvas and beginning backent integration
+> ##### _Task:_ Work on canvas and beginning backent integration
 > ##### _What Accomplished:_ Canvas integration begin, still running into issues
 > ##### _Time Duration:_  2 hours
 
