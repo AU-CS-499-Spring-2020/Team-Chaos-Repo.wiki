@@ -146,4 +146,64 @@
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
 > ##### _Task:_ work on canvas
 > ##### _What Accomplished:_ 
-> ##### _Time Duration:_ 
+> ##### _Time Duration:_ 2 hours
+
+#### March 27, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ work on canvas and beginning backent integration
+> ##### _What Accomplished:_ Canvas integration begin, still running into issues
+> ##### _Time Duration:_  2 hours
+
+#### March 30th, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Canvas and Backend Integration 
+> ##### _What Accomplished:_ Continued backend integration and working with getting canvas working
+> ##### _Time Duration:_  2 hours
+
+#### April 1st, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Presentation 3 Prep 
+> ##### _What Accomplished:_ Began the powerpoint for presenation 3 
+> ##### _Time Duration:_  2 hours
+
+#### April 3rd, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Presentation 3 Prep 
+> ##### _What Accomplished:_ Wrote the progress report for presenation 3
+> ##### _Time Duration:_  2 hours
+
+#### April 6th, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Debugging backend integration and the canvas
+> ##### _What Accomplished:_ Found many issues, working going through the code by each exception that is thrown
+> ##### _Time Duration:_  2 hours
+
+#### April 8th, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Continued Debugging backend integration and the canvas
+> ##### _What Accomplished:_ Found many issues, working going through the code by each exception that is thrown
+> ##### _Time Duration:_  2 hours
+
+#### April 10th, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Continued Debugging backend integration and the canvas. Worked on URCA presentation.
+> ##### _What Accomplished:_ Found many issues, working going through the code by each exception that is thrown. Determined that the backend team will be meeting over the weekend to finish debugging the backend
+> ##### _Time Duration:_  2 hours
+
+#### April 11th, 2020 : 6:00 PM
+> ##### _In Attendance:_ Renee Lucas, Brennen Nalley, Kyle Ackert
+> ##### _Task:_ Finished debugging the backend.
+> ##### _What Accomplished:_ Backend is not working and we are getting a dot on the canvas. The next step is to fix the canvas to display the fractal image properly using the "Sierpinski square". 
+> ##### _Time Duration:_  45 minutes
+
+#### April 13th, 2020 : 2:00 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Presentation Modifications and 2nd Run through by ourselves
+> ##### _What Accomplished:_ Final Version of the URCA Presentation and we are ready for URCA
+> ##### _Time Duration:_  1 hours
+
+#### April 15th, 2020 : 9:00 AM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ URCA Presentation
+> ##### _What Accomplished:_ URCA was canceled due to unforeseen circumstances. Met afterward to work on changing our formula to the "Serpenski Triangle"
+> ##### _Time Duration:_  2 hours
