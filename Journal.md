@@ -205,5 +205,5 @@
 #### April 15th, 2020 : 9:00 AM
 > ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
 > ##### _Task:_ URCA Presentation
-> ##### _What Accomplished:_ URCA was canceled due to unforeseen circumstances. Met afterward to work on changing our formula to the "Serpenski Triangle"
-> ##### _Time Duration:_  2 hours
+> ##### _What Accomplished:_ URCA was canceled due to unforeseen circumstances. Met afterward to work on changing our formula to the "Serpenski Triangle". Also worked on centering of the fractal in the canvas.
+> ##### _Time Duration:_  3.5 hours
