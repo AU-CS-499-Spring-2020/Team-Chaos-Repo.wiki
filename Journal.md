@@ -205,3 +205,9 @@
 > ##### _Task:_ URCA Presentation
 > ##### _What Accomplished:_ URCA was canceled due to unforeseen circumstances. Met afterward to work on changing our formula to the "Sierpinski Triangle". Also worked on centering of the fractal in the canvas.
 > ##### _Time Duration:_  3.5 hours
+
+#### April 15th, 2020 : 7:30 AM
+> ##### _In Attendance:_ Branden Barber
+> ##### _Task:_ Overhaul user controls on interact.html
+> ##### _What Accomplished:_ User controls were updated to be select elements and user input now works with fractal generation
+> ##### _Time Duration:_  1 hour
