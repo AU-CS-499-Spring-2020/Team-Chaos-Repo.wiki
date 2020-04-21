@@ -211,3 +211,15 @@
 > ##### _Task:_ Overhaul user controls on interact.html
 > ##### _What Accomplished:_ User controls were updated to be select elements and user input now works with fractal generation
 > ##### _Time Duration:_  1 hour
+
+#### April 20th, 2020 : 1:00 PM
+> ##### _In Attendance:_ Brennen Nalley
+> ##### _Task:_ Fix String Generator issue
+> ##### _What Accomplished:_ Modified the string generator class to randomly add characters based upon the characters given in the seed.
+> ##### _Time Duration:_  1.5 hours
+
+#### April 20th, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ Work on Final Report
+> ##### _What Accomplished:_ Divided up the final report and everyone began to write their sections. 
+> ##### _Time Duration:_  1.5 hours
