@@ -229,3 +229,9 @@
 > ##### _Task:_ Continued work on Final Report
 > ##### _What Accomplished:_ Divided up the final report and everyone continued to write their sections. 
 > ##### _Time Duration:_  1.5 hours
+
+#### April 24th, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Kyle Ackert, Jacob Garry
+> ##### _Task:_ URCA Video Recording
+> ##### _What Accomplished:_ Recorded URCA Presentation
+> ##### _Time Duration:_  1 hour
