@@ -235,3 +235,9 @@
 > ##### _Task:_ URCA Video Recording
 > ##### _What Accomplished:_ Recorded URCA Presentation
 > ##### _Time Duration:_  1 hour
+
+#### May 1st, 2020 : 7:30 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Jacob Garry
+> ##### _Task:_ Finalize final presentation and report
+> ##### _What Accomplished:_ Finalize final presentation and report
+> ##### _Time Duration:_  1 hour
