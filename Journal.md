@@ -241,3 +241,9 @@
 > ##### _Task:_ Finalize final presentation and report
 > ##### _What Accomplished:_ Finalize final presentation and report
 > ##### _Time Duration:_  1 hour
+
+#### May 2nd, 2020 : 3:00 PM
+> ##### _In Attendance:_ Branden Barber, Renee Lucas, Brennen Nalley, Jacob Garry, Kyle Ackert
+> ##### _Task:_ Final Presentation Practice
+> ##### _What Accomplished:_  Practice the final presentation
+> ##### _Time Duration:_  1 hour
